@@ -20,8 +20,8 @@ DEFAULT_MODEL_RATES: dict[str, ModelRate] = {
     # Groq models
     "llama-3.3-70b-versatile": ModelRate("groq", 0.59, 0.79),
     "llama-3.1-8b-instant": ModelRate("groq", 0.05, 0.08),
-    "openai/gpt-oss-20b": ModelRate("groq", 0.10, 0.50),
-    "openai/gpt-oss-120b": ModelRate("groq", 0.15, 0.60),
+    "openai/gpt-oss-20b": ModelRate("groq", 0.17, 0.36),
+    "openai/gpt-oss-120b": ModelRate("groq", 0.33, 0.71),
     "mixtral-8x7b-32768": ModelRate("groq", 0.24, 0.24),
     "gemma2-9b-it": ModelRate("groq", 0.20, 0.20),
     "deepseek-r1-distill-llama-70b": ModelRate("groq", 0.75, 0.99),
