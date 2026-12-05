@@ -358,8 +358,7 @@
             <label>Groq Model</label>
             <select id="pgGroqModel">
               <option value="openai/gpt-oss-20b">openai/gpt-oss-20b</option>
-              <option value="llama-3.3-70b-versatile">llama-3.3-70b-versatile</option>
-              <option value="llama-3.1-8b-instant">llama-3.1-8b-instant</option>
+              <option value="openai/gpt-oss-120b">openai/gpt-oss-120b</option>
             </select>
           </div>
         </div>
@@ -385,7 +384,7 @@
             <label>Model</label>
             <select id="simModel">
               <option value="openai/gpt-oss-20b">openai/gpt-oss-20b</option>
-              <option value="llama-3.3-70b-versatile">llama-3.3-70b-versatile</option>
+              <option value="openai/gpt-oss-120b">openai/gpt-oss-120b</option>
               <option value="deepseek-r1-distill-llama-70b">deepseek-r1-distill-llama-70b</option>
               <option value="llama3.2">llama3.2</option>
               <option value="qwen2.5-coder:7b">qwen2.5-coder:7b</option>
@@ -525,8 +524,8 @@
     let isBackendConnected = false;
 
     const MODEL_RATES = {
-      'openai/gpt-oss-20b': { provider: 'groq', in1m: 0.10, out1m: 0.50 },
-      'openai/gpt-oss-120b': { provider: 'groq', in1m: 0.15, out1m: 0.60 },
+      'openai/gpt-oss-20b': { provider: 'groq', in1m: 0.17, out1m: 0.36 },
+      'openai/gpt-oss-120b': { provider: 'groq', in1m: 0.33, out1m: 0.71 },
       'llama-3.3-70b-versatile': { provider: 'groq', in1m: 0.59, out1m: 0.79 },
       'llama-3.1-8b-instant': { provider: 'groq', in1m: 0.05, out1m: 0.08 },
       'deepseek-r1-distill-llama-70b': { provider: 'groq', in1m: 0.75, out1m: 0.99 },
