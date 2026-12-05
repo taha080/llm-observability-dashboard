@@ -8,9 +8,9 @@ from llm_obs.pricing import PricingCatalog, estimate_cost, normalized_Provider_i
 
 
 def test_estimate_cost_known_groq_model() -> None:
-    # openai/gpt-oss-20b: $0.10 / 1M input, $0.50 / 1M output
+    # openai/gpt-oss-20b: $0.17 / 1M input, $0.36 / 1M output
     cost = estimate_cost("openai/gpt-oss-20b", prompt_tokens=10_000, completion_tokens=20_000)
-    assert cost == pytest.approx(0.001 + 0.01, rel=1e-6)
+    assert cost == pytest.approx(0.0017 + 0.0072, rel=1e-6)
 
 
 def test_estimate_cost_local_ollama_is_zero() -> None:
